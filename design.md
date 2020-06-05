@@ -6,15 +6,17 @@
  * (similar to `X.createElement`, except that
  * element tag is predefined and a default
  * class name will be injected if `class` property
- * doesn't exist in `props`; note that if you are
- * specifying custom class names in `props`, you'll
- * need to include the default one to make styles work.)
+ * doesn't exist in `props`; note that default
+ * class name(s) and other default props may be
+ * overwritten by your props, and if this happens,
+ * you may need to deal with it yourself.)
  */type DesignComponent = (props?: object | null, ...children: unknown[]) => any;
 
 /**
  * Design a type of components
  * @param tag The element tag
  * @param className Default class name(s)
+ * @param defaults Optional default props
  * @returns A component factory
- */const design: (tag: string, className: string | string[]) => DesignComponent;
+ */const design: (tag: string, className: string | string[], defaults?: object | null | undefined) => DesignComponent;
 ```

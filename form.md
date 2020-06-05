@@ -16,4 +16,6 @@
 /**
  * Component factory of text inputs
  */const TextInput: DesignComponent;
+const CHECKBOX_CLASS: string;
+const Checkbox: DesignComponent;
 ```
